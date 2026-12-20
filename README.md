@@ -27,9 +27,9 @@
 
 ```bash
 # Claude Code
-git clone <本仓库地址> ~/.claude/skills/talk-rehearsal
+git clone https://github.com/epose-37/talk-rehearsal.git ~/.claude/skills/talk-rehearsal
 # Codex
-git clone <本仓库地址> ~/.codex/skills/talk-rehearsal
+git clone https://github.com/epose-37/talk-rehearsal.git ~/.codex/skills/talk-rehearsal
 ```
 
 你的资料默认放在技能文件夹下的 `data/`（不会被提交，也不会在更新时被冲掉），第一次用时会从 `templates/` 复制三份模板过去。想放别处，跟 AI 说一声就行。
