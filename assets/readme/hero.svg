@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+  <title id="title">开口预演 talk-rehearsal</title>
+  <desc id="desc">发出去之前，先跟 AI 演的对方练一遍。右侧示例：AI 扮演的小林说提案一堆没来得及看，我的回答被复盘划掉并改写成接住话头的一句。</desc>
+  <rect width="1200" height="460" rx="28" fill="#F6F1E8"/>
+
+  <g id="title-block" transform="translate(64 10)" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Segoe UI',sans-serif">
+    <text x="0" y="92" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18" fill="#8A8378" letter-spacing="1">AGENT SKILL · CLAUDE CODE / CODEX</text>
+    <text x="0" y="178" font-size="76" font-weight="800" fill="#1F1C18">开口预演</text>
+    <text x="0" y="234" font-size="28" fill="#1F1C18">发出去之前，</text>
+    <text x="0" y="274" font-size="28" fill="#1F1C18">先跟 AI 演的对方练一遍。</text>
+    <g transform="translate(0 322)" font-size="20">
+      <rect x="0" y="0" width="92" height="40" rx="20" fill="#E6DED1"/><text x="46" y="27" text-anchor="middle" fill="#1F1C18">录入</text>
+      <text x="106" y="27" fill="#8A8378">→</text>
+      <rect x="132" y="0" width="92" height="40" rx="20" fill="#2F6B4F"/><text x="178" y="27" text-anchor="middle" fill="#FFFFFF">预演</text>
+      <text x="238" y="27" fill="#8A8378">→</text>
+      <rect x="264" y="0" width="92" height="40" rx="20" fill="#E6DED1"/><text x="310" y="27" text-anchor="middle" fill="#1F1C18">复盘</text>
+      <text x="370" y="27" fill="#8A8378">→</text>
+      <rect x="396" y="0" width="120" height="40" rx="20" fill="#E6DED1"/><text x="456" y="27" text-anchor="middle" fill="#1F1C18">下次记住</text>
+    </g>
+    <text x="0" y="400" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="17" fill="#8A8378">github.com/epose-37/talk-rehearsal · MIT</text>
+  </g>
+
+  <g id="proof" transform="translate(648 40)" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Segoe UI',sans-serif">
+    <rect x="0" y="0" width="500" height="380" rx="22" fill="#FFFFFF" stroke="#E2D9CB" stroke-width="2"/>
+    <text x="28" y="42" font-size="18" fill="#8A8378">预演 · 约小林看演示</text>
+    <text x="472" y="42" font-size="16" fill="#B0A89B" text-anchor="end">示例</text>
+    <line x1="28" y1="60" x2="472" y2="60" stroke="#EFE8DC" stroke-width="2"/>
+
+    <text x="28" y="96" font-size="17" fill="#8A8378">小林（AI 演的）</text>
+    <rect x="28" y="106" width="372" height="48" rx="14" fill="#F1ECE3"/>
+    <text x="46" y="137" font-size="21" fill="#1F1C18">是啊，提案一堆，还没来得及看哈</text>
+
+    <rect x="148" y="172" width="324" height="48" rx="14" fill="#DCEBE2"/>
+    <text x="166" y="203" font-size="21" fill="#1F1C18">没事不急～那我过两周再找你</text>
+    <path d="M160 197 C 240 192, 360 200, 458 193" stroke="#D2483E" stroke-opacity="0.85" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+    <g transform="translate(28 262)">
+      <text x="0" y="0" font-size="18" font-weight="700" fill="#D2483E">复盘 · 最该改的一句</text>
+      <text x="0" y="30" font-size="18" fill="#8A8378">他递来的话头（提案）没接住</text>
+      <rect x="0" y="44" width="444" height="52" rx="14" fill="#FFF4F2" stroke="#F0C9C4" stroke-width="2"/>
+      <text x="18" y="77" font-size="21" fill="#1F1C18">提案到哪一步了？卡住的地方我也许帮得上</text>
+    </g>
+  </g>
+</svg>

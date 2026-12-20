@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">开口预演怎么运转</title>
+  <desc id="desc">四步：录入人物卡，预演时 AI 照人物卡演对方，复盘出四行表和最该改的一句，常犯的毛病进入下次记住，下一场开场提醒。</desc>
+  <rect width="1200" height="330" rx="28" fill="#F6F1E8"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Segoe UI',sans-serif">
+    <g transform="translate(48 48)">
+      <rect width="250" height="190" rx="20" fill="#FFFFFF" stroke="#E2D9CB" stroke-width="2"/>
+      <text x="24" y="44" font-family="ui-monospace,Menlo,monospace" font-size="18" fill="#8A8378">01</text>
+      <text x="24" y="84" font-size="30" font-weight="700" fill="#1F1C18">录入</text>
+      <text x="24" y="124" font-size="20" fill="#5C564D">贴聊天截图，</text>
+      <text x="24" y="152" font-size="20" fill="#5C564D">建一张人物卡</text>
+    </g>
+    <text x="312" y="152" font-size="26" fill="#8A8378">→</text>
+    <g transform="translate(342 48)">
+      <rect width="250" height="190" rx="20" fill="#2F6B4F"/>
+      <text x="24" y="44" font-family="ui-monospace,Menlo,monospace" font-size="18" fill="#BFD8CB">02</text>
+      <text x="24" y="84" font-size="30" font-weight="700" fill="#FFFFFF">预演</text>
+      <text x="24" y="124" font-size="20" fill="#E4F0E9">AI 照人物卡演对方，</text>
+      <text x="24" y="152" font-size="20" fill="#E4F0E9">不顺着你</text>
+    </g>
+    <text x="606" y="152" font-size="26" fill="#8A8378">→</text>
+    <g transform="translate(636 48)">
+      <rect width="250" height="190" rx="20" fill="#FFFFFF" stroke="#E2D9CB" stroke-width="2"/>
+      <text x="24" y="44" font-family="ui-monospace,Menlo,monospace" font-size="18" fill="#8A8378">03</text>
+      <text x="24" y="84" font-size="30" font-weight="700" fill="#1F1C18">复盘</text>
+      <text x="24" y="124" font-size="20" fill="#5C564D">四行表＋</text>
+      <text x="24" y="152" font-size="20" fill="#D2483E">最该改的一句</text>
+    </g>
+    <text x="900" y="152" font-size="26" fill="#8A8378">→</text>
+    <g transform="translate(930 48)">
+      <rect width="222" height="190" rx="20" fill="#FFFFFF" stroke="#E2D9CB" stroke-width="2"/>
+      <text x="24" y="44" font-family="ui-monospace,Menlo,monospace" font-size="18" fill="#8A8378">04</text>
+      <text x="24" y="84" font-size="30" font-weight="700" fill="#1F1C18">下次记住</text>
+      <text x="24" y="124" font-size="20" fill="#5C564D">常犯的毛病，</text>
+      <text x="24" y="152" font-size="20" fill="#5C564D">下一场先提醒</text>
+    </g>
+    <path d="M1041 246 C 1041 300, 467 300, 467 250" stroke="#2F6B4F" stroke-width="3" fill="none" stroke-dasharray="8 8"/>
+    <path d="M457 262 L467 246 L477 262" stroke="#2F6B4F" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="754" y="314" font-size="20" fill="#2F6B4F" text-anchor="middle">下一场</text>
+  </g>
+</svg>
