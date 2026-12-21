@@ -94,6 +94,12 @@ examples/小林.md          一张填好的虚构人物卡
 
 </details>
 
+## 同系列
+
+- [AI 汇报 8 行规矩](https://github.com/epose-37/ai-report-rules)：让 AI 先说结论，一次只问你一件事
+- [报价不心虚](https://github.com/epose-37/gig-quote)：接私活被问多少钱，4 个问题出一页报价单
+- [批奏折](https://github.com/epose-37/ai-red-pen)：AI 写稿上奏，你来准奏、驳回、朱批，它只改你准了的地方
+
 ## 许可证
 
 MIT
